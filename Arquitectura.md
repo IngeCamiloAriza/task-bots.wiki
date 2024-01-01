@@ -2,8 +2,8 @@
 
 A continuación se observa los diagramas de arquitectura del proyecto
 
-## Paquetes 
+## Paquetes :package:
 
-## Secuencia 
+## Secuencia :twisted_rightwards_arrows:
 
-## Clases
+## Clases :card_file_box:
