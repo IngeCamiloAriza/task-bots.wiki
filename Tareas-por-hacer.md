@@ -2,13 +2,13 @@
 
 A continuación se observa las tareas que faltan por funcionalidad:
 
-## Proyect 
+## Proyect :package: 
 
 * - [x] Configurar espacio en el **pc** para el proyecto
 * - [x] Crear base inicial **Wiki** del proyecto 
 * - [ ] Crear espacio correspondiente en la **Wiki**
 
-## Console
+## Console :bento:
 
 * - [X] Crear estructura básica del proyecto 
 * - [ ] Generar **lectura por archivo**
@@ -19,13 +19,13 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [ ] Generar lectura por **MySQL** y su correspondiente actualización al **README**
 
 
-## Api
+## Api :globe_with_meridians:
 
 * - [ ] Actualizar configuración para servicio REST
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
 * - [ ] Actualizar docker-compose
 
-## Cloud  
+## Cloud :rocket:
 
 * - [ ] Actualizar configuración para la nube   
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
