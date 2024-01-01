@@ -6,7 +6,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 * - [x] Configurar espacio en el **pc** para el proyecto
 * - [x] Crear base inicial **Wiki** del proyecto 
-* - [ ] Crear espacio correspondiente en la **Wiki**
+* - [x] Crear espacio correspondiente en la **Wiki**
 
 ## Console :bento:
 
