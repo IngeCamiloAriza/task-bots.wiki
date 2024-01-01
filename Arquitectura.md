@@ -1,6 +1,9 @@
  # :building_construction: Arquitectura
 
-A continuación se observa los diagramas de arquitectura del proyecto
+A continuación se observa los diagramas de arquitectura del proyecto: 
+
+### Herramienta utilizada
+* [Draw](https://app.diagrams.net/)
 
 ## Paquetes :package:
 
