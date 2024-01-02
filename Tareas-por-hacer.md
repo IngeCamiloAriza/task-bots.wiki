@@ -25,7 +25,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [ ] Actualizar configuración para servicio **REST**
 * - [ ] Actualizar **validaciones** 
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
-* - [ ] Actualizar docker-compose
+* - [ ] Actualizar **docker-compose**
 * - [ ] Realizar **pruebas de carga**  
 
 ## Cloud :rocket:
