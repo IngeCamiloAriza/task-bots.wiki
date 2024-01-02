@@ -10,9 +10,10 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 ## Console :bento:
 
-* - [X] Crear estructura básica del proyecto 
+* - [X] Crear **estructura básica** del proyecto 
 * - [ ] Generar **lectura por archivo**
-* - [ ] Agregar pruebas unitarias
+* - [ ] Agregar **validaciones** 
+* - [ ] Agregar **pruebas unitarias**
 * - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
 * - [ ] Crear **docker-compose**
 * - [ ] Generar lectura por **Redis** y su correspondiente actualización al **README** 
@@ -21,11 +22,14 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 ## Api :globe_with_meridians:
 
-* - [ ] Actualizar configuración para servicio REST
+* - [ ] Actualizar configuración para servicio **REST**
+* - [ ] Actualizar **validaciones** 
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
 * - [ ] Actualizar docker-compose
+* - [ ] Realizar **pruebas de carga**  
 
 ## Cloud :rocket:
 
-* - [ ] Actualizar configuración para la nube   
+* - [ ] Actualizar configuración para la **nube**   
+* - [ ] Actualizar **validaciones** 
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
