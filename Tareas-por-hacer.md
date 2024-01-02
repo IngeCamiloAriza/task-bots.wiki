@@ -11,14 +11,25 @@ A continuación se observa las tareas que faltan por funcionalidad:
 ## Console :bento:
 
 * - [X] Crear **estructura básica** del proyecto 
-* - [ ] Generar **lectura, escritura y actualización** por **archivo**
+* - [ ] Generar **consumo** por **archivo**
+
+  * - [ ] Búsqueda 
+  * - [ ] Actualización 
+  * - [ ] Creación 
 * - [ ] Agregar **validaciones** 
 * - [ ] Agregar **pruebas unitarias**
 * - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
 * - [ ] Crear **docker-compose**
-* - [ ] Generar **lectura, escritura y actualización** por **Redis** y su correspondiente actualización al **README** 
-* - [ ] Generar **lectura, escritura y actualización** por **MySQL** y su correspondiente actualización al **README**
+* - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README** 
 
+  * - [ ] Búsqueda 
+  * - [ ] Actualización 
+  * - [ ] Creación 
+* - [ ] Generar consumo por **MySQL** y su correspondiente actualización al **README**
+
+  * - [ ] Búsqueda 
+  * - [ ] Actualización 
+  * - [ ] Creación 
 
 ## Api :globe_with_meridians:
 
