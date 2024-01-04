@@ -19,7 +19,6 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 * - [ ] Agregar, retocar o refinar **validaciones** 
 * - [ ] Agregar **pruebas unitarias**
-* - [ ] Revisar a nivel de proyecto si requiere afinamiento    
 * - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
 * - [ ] Crear **docker-compose**
 * - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README** 
@@ -29,10 +28,12 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [ ] Creación 
 
 * - [ ] Generar consumo por **MySQL** y su correspondiente actualización al **README**
-
+ 
   * - [ ] Búsqueda 
   * - [ ] Actualización 
   * - [ ] Creación 
+
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
 
 ## Api :globe_with_meridians:
 
@@ -41,9 +42,11 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
 * - [ ] Actualizar **docker-compose**
 * - [ ] Realizar **pruebas de carga**  
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
 
 ## Cloud :rocket:
 
 * - [ ] Actualizar configuración para la **nube**   
 * - [ ] Actualizar **validaciones** 
 * - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
