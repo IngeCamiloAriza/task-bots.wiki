@@ -16,8 +16,10 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [x] Búsqueda 
   * - [ ] Actualización 
   * - [ ] Creación 
+
 * - [ ] Agregar, retocar o refinar **validaciones** 
 * - [ ] Agregar **pruebas unitarias**
+* - [ ] Revisar a nivel de proyecto si requiere afinamiento    
 * - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
 * - [ ] Crear **docker-compose**
 * - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README** 
@@ -25,6 +27,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [ ] Búsqueda 
   * - [ ] Actualización 
   * - [ ] Creación 
+
 * - [ ] Generar consumo por **MySQL** y su correspondiente actualización al **README**
 
   * - [ ] Búsqueda 
