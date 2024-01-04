@@ -10,13 +10,13 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 ## Console :bento:
 
-* - [X] Crear **estructura básica** del proyecto 
+* - [x] Crear **estructura básica** del proyecto 
 * - [ ] Generar **consumo** por **archivo**
 
-  * - [ ] Búsqueda 
+  * - [x] Búsqueda 
   * - [ ] Actualización 
   * - [ ] Creación 
-* - [ ] Agregar **validaciones** 
+* - [ ] Agregar, retocar o refinar **validaciones** 
 * - [ ] Agregar **pruebas unitarias**
 * - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
 * - [ ] Crear **docker-compose**
