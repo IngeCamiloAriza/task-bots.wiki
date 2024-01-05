@@ -4,49 +4,53 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 ## Proyect :package: 
 
-* - [x] Configurar espacio en el **pc** para el proyecto
-* - [x] Crear base inicial **Wiki** del proyecto 
-* - [x] Crear espacio correspondiente en la **Wiki**
+* - [x] Configurar espacio en el **pc** para el proyecto.
+* - [x] Crear base inicial **Wiki** del proyecto. 
+* - [x] Crear espacio correspondiente en la **Wiki**.
 
 ## Console :bento:
 
-* - [x] Crear **estructura básica** del proyecto 
-* - [ ] Generar **consumo** por **archivo**
+* - [x] Crear **estructura básica** del proyecto. 
+* - [ ] Generar **consumo** por **archivo**.
 
-  * - [x] Búsqueda 
-  * - [ ] Actualización 
-  * - [ ] Creación 
+  * - [x] Búsqueda. 
+  * - [ ] Creación. 
+  * - [ ] Actualización. 
 
-* - [ ] Agregar, retocar o refinar **validaciones** 
-* - [ ] Agregar **pruebas unitarias**
-* - [ ] Crear diagramas de **arquitectura inicial** y subirlo a su espacio correspondiente
-* - [ ] Crear **docker-compose**
-* - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README** 
+* - [ ] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
+* - [ ] Agregar, retocar o refinar **validaciones**. 
+* - [ ] Agregar **pruebas unitarias**.
+* - [ ] Crear versión inicial diagramas los siguientes:
+  * - [ ] Clases.
+  * - [ ] secuencia. 
+* - [ ] Crear **docker-compose**.
+* - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README**. 
 
-  * - [ ] Búsqueda 
-  * - [ ] Actualización 
-  * - [ ] Creación 
+  * - [ ] Búsqueda. 
+  * - [ ] Actualización. 
+  * - [ ] Creación. 
 
-* - [ ] Generar consumo por **MySQL** y su correspondiente actualización al **README**
+* - [ ] Generar consumo por **MySQL** y su correspondiente actualización al **README**.
  
-  * - [ ] Búsqueda 
-  * - [ ] Actualización 
-  * - [ ] Creación 
+  * - [ ] Búsqueda. 
+  * - [ ] Actualización. 
+  * - [ ] Creación. 
 
-* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
+* - [ ] Actualizar **diagramas** correspondiente.
 
 ## Api :globe_with_meridians:
 
-* - [ ] Actualizar configuración para servicio **REST**
-* - [ ] Actualizar **validaciones** 
-* - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
-* - [ ] Actualizar **docker-compose**
-* - [ ] Realizar **pruebas de carga**  
-* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
+* - [ ] Actualizar configuración para servicio **REST**.
+* - [ ] Actualizar **validaciones**.
+* - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente.
+* - [ ] Actualizar **docker-compose**.
+* - [ ] Realizar **pruebas de carga**. 
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
 
 ## Cloud :rocket:
 
-* - [ ] Actualizar configuración para la **nube**   
-* - [ ] Actualizar **validaciones** 
-* - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente
-* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**
+* - [ ] Actualizar configuración para la **nube**.   
+* - [ ] Actualizar **validaciones**. 
+* - [ ] Actualizar diagramas de **arquitectura** y subirlo a su espacio correspondiente.
+* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
