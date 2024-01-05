@@ -14,7 +14,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [ ] Generar **consumo** por **archivo**.
 
   * - [x] Búsqueda. 
-  * - [ ] Creación. 
+  * - [x] Creación. 
   * - [ ] Actualización. 
 
 * - [ ] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
