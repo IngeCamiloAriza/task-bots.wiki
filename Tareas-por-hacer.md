@@ -17,7 +17,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [x] Creación. 
   * - [ ] Actualización. 
 
-* - [ ] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
+* - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
 * - [ ] Agregar, retocar o refinar **validaciones**. 
 * - [ ] Agregar **pruebas unitarias**.
 * - [ ] Crear versión inicial diagramas los siguientes:
