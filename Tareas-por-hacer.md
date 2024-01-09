@@ -15,7 +15,7 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
   * - [x] Búsqueda. 
   * - [x] Creación. 
-  * - [ ] Actualización. 
+  * - [ ] Actualización de estado. 
 
 * - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
 * - [ ] Agregar, retocar o refinar **validaciones**. 
