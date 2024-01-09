@@ -20,9 +20,12 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
 * - [ ] Agregar, retocar o refinar **validaciones**. 
 * - [ ] Agregar **pruebas unitarias** y configuración de **SonarQube**.
+* - [ ] Revisar si el hasta el momento **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
 * - [ ] Crear **versión** inicial **diagramas** los siguientes y subirlo a su espacio correspondiente:
+
   * - [ ] Clases.
   * - [ ] secuencia. 
+
 * - [ ] Crear **docker-compose**.
 * - [ ] Generar consumo por **Redis** y su correspondiente actualización al **README**. 
 
@@ -36,7 +39,6 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [ ] Actualización. 
   * - [ ] Creación. 
 
-* - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
 * - [ ] Actualizar **diagramas** correspondiente.
 
 ## Api :globe_with_meridians:
