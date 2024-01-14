@@ -11,14 +11,14 @@ A continuación se observa las tareas que faltan por funcionalidad:
 ## Console :bento:
 
 * - [x] Crear **estructura básica** del proyecto. 
-* - [ ] Generar **consumo** por **archivo**.
+* - [x] Generar **consumo** por **archivo**.
 
   * - [x] Búsqueda. 
   * - [x] Creación. 
   * - [x] Actualización de estado. 
 
 * - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
-* - [x] Agregar, retocar o refinar **validaciones**. 
+* - [ ] Agregar, retocar o refinar **validaciones**. 
 * - [ ] Agregar **pruebas unitarias** y configuración de **SonarQube**.
 * - [ ] Revisar si el hasta el momento **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
 * - [ ] Crear **versión** inicial **diagramas** los siguientes y subirlo a su espacio correspondiente:
