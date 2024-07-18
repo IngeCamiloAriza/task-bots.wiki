@@ -18,9 +18,9 @@ A continuación se observa las tareas que faltan por funcionalidad:
   * - [x] Actualización de estado. 
 
 * - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
+* - [ ] Revisión de **código** o algún **afinamiento** debido  al nueva estructura  para implementar.
 * - [ ] Agregar, retocar o refinar **validaciones**. 
 * - [ ] Agregar **pruebas unitarias** y configuración de **SonarQube**.
-* - [ ] Revisar si el hasta el momento **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
 * - [ ] Crear **versión** inicial **diagramas** los siguientes y subirlo a su espacio correspondiente:
 
   * - [ ] Clases.
