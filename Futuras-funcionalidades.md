@@ -10,7 +10,7 @@ A continuación se observa la evolución que va a tener el proyecto:
 
 ## Api :globe_with_meridians:
 
-> Funcionalidad en donde se actualiza el **bot** para que se pueda consumir por **servicios**
+> Funcionalidad en donde se actualiza el **bot** para que se pueda consumir por **servicios** o **suscripción** a **colas** o **mensajes**
 
 * **Estado:** Por hacer  
 
