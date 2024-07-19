@@ -19,7 +19,6 @@ A continuación se observa las tareas que faltan por funcionalidad:
 
 * - [x] Crear diagramas de **paquetes** y subirlo a su espacio correspondiente. 
 * - [ ] Revisión de **código** o algún **afinamiento** debido  al nueva estructura  para implementar.
-* - [ ] Agregar, retocar o refinar **validaciones**. 
 * - [ ] Agregar **pruebas unitarias** y configuración de **SonarQube**.
 * - [ ] Crear **versión** inicial **diagramas** los siguientes y subirlo a su espacio correspondiente:
 
@@ -49,6 +48,10 @@ A continuación se observa las tareas que faltan por funcionalidad:
 * - [ ] Actualizar **docker-compose**.
 * - [ ] Realizar **pruebas de carga**. 
 * - [ ] Revisar si el **código** requiere algún **afinamiento** y en caso de ser necesario **realizarlo**.
+
+## Colas y mensajes :twisted_rightwards_arrows:
+
+* - [ ] Configuración 
 
 ## Cloud :rocket:
 
